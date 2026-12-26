@@ -14,7 +14,7 @@
 | Generation & Edition | Core Capabilities | Status / License |
 | :--- | :--- | :--- |
 | **Shifratio Nano (GEN 0)** | 4 specialized micro-utilities: **Nano AES**, **Nano RSA**, **Nano ChaCha20**, and **Nano Fernet**. | 10-min Free Trial / Key |
-| **Shifratio Lite (1.2)** *(Open Source)* | Classic multi-layer text encryption (Caesar, Vigenère, XOR, Base64/Hex) with customizable pipeline order. | **Free Forever** |
+| **Shifratio Lite (1.2)** *(Open Source)* | Classic multi-layer text encryption (Base64/Hex) with customizable pipeline order. | **Free Forever** |
 | **Shifratio Standard (2.1)** | Balanced everyday encryption utility with extended cipher modes and file support. | Legacy / Archive |
 | **Shifratio Pro (3.1)** | Cascade encryption (**AES-256-GCM**, **ChaCha20-Poly1305**, **Fernet**), RSA-4096 key wrapping, file encryption, and zero-trace wiping. | 10-min Free Trial / Key |
 | **Shifratio Evo (GEN 4)** | Next-gen architecture introducing smart container formats and automated decryption workflows. | Legacy / Archive |
@@ -47,7 +47,7 @@ All active paid editions include a **10-minute free trial** on first launch. To 
 | Поколение и редакция | Основные возможности | Статус / Лицензия |
 | :--- | :--- | :--- |
 | **Shifratio Nano (GEN 0)** | 4 специализированные микро-утилиты под конкретный алгоритм: **Nano AES**, **Nano RSA**, **Nano ChaCha20** и **Nano Fernet**. | 10 мин. триал / Ключ |
-| **Shifratio Lite (1.2)** *(Открытый код)* | Многослойное шифрование текста (Цезарь, Виженер, XOR, Base64/Hex) с настраиваемым порядком каскада. | **Бесплатно навсегда** |
+| **Shifratio Lite (1.2)** *(Открытый код)* | Многослойное шифрование текста (Base64/Hex) с настраиваемым порядком каскада. | **Бесплатно навсегда** |
 | **Shifratio Standard (2.1)** | Сбалансированная базовая версия для повседневного шифрования текста и файлов. | Архивная версия |
 | **Shifratio Pro (3.1)** | Каскадное шифрование (**AES-256-GCM**, **ChaCha20-Poly1305**, **Fernet**), защита ключей через RSA-4096, шифрование файлов и затирание следов. | 10 мин. триал / Ключ |
 | **Shifratio Evo (GEN 4)** | Новая архитектура контейнеров с поддержкой автоматического распознавания формата при расшифровке. | Архивная версия |
